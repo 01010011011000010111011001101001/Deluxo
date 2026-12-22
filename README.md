@@ -51,7 +51,7 @@ Close GTA and the runner. Merge the manual ZIP's **scripts**, **mods** and **plu
 | Select / back | Enter / Backspace | Unassigned |
 | Toggle map rendering | L | Unassigned |
 
-All controls can be customised in Setup. Doors, hood, paint, UI theme and flight mode can also be controlled through the centre console. The standalone SAVRadio phone app is a separate mod.
+All controls can be customised in Setup. Doors, hood, paint, UI theme and flight mode can also be controlled through the centre console.
 
 **Client-side only:** the custom Deluxo, paint and console are not synced to other players. This is a Story Mode mod.
 
