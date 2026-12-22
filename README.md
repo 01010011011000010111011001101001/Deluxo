@@ -27,7 +27,7 @@ Download **[Deluxo-Setup-1.1.exe](https://github.com/010100110110000101110110011
 
 ## Manual installation
 
-Download **[Deluxo-1.1-manual-install.zip](https://github.com/01010011011000010111001101001/Deluxo/releases/download/v1.1/Deluxo-1.1-manual-install.zip)** from [Releases](https://github.com/01010011011000010111001101001/Deluxo/releases/tag/v1.1). It contains the 348 mod files. Verify either download with [SHA256SUMS.txt](https://github.com/01010011011000010111001101001/Deluxo/releases/download/v1.1/SHA256SUMS.txt). If VISE is not installed, use a compatible VISE runtime or the Windows installer above. The [older V59 snapshot](https://github.com/01010011011000010111001101001/Deluxo/releases/tag/v59-working-20261222) is retained for reference.
+Download **[Deluxo-1.1-manual-install.zip](https://github.com/01010011011000010111001101001/Deluxo/releases/download/v1.1/Deluxo-1.1-manual-install.zip)** from [Releases](https://github.com/01010011011000010111001101001/Deluxo/releases/tag/v1.1). It contains the 348 mod files. Verify either download with [SHA256SUMS.txt](https://github.com/01010011011000010111001101001/Deluxo/releases/download/v1.1/SHA256SUMS.txt). If VISE is not installed, use a compatible VISE runtime or the Windows installer above.
 
 Use a compatible **GTA VI 1.0.2.1 Story Mode runner** with working **VISE, ViceHook, Luau and VFS stream overrides**. Tested on VODKA; not every runner or build is verified.
 
