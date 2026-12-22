@@ -23,11 +23,11 @@
 
 ![Deluxo Flight Edition Setup 1.1](deluxo-setup-1.1.png)
 
-The **1.1 installer** is tested locally and being prepared for [Releases](https://github.com/01010011011000010111011001101001/Deluxo/releases). Close the game and runner, open Setup, select the runner's executable, then choose **Install**. **All controls** lets you remap bindings. Setup reuses a compatible VISE installation and can uninstall Deluxo without removing shared VISE. The **Updates** button opens GitHub Releases.
+Download **[Deluxo-Setup-1.1.exe](https://github.com/01010011011000010111011001101001/Deluxo/releases/download/v1.1/Deluxo-Setup-1.1.exe)** from [Releases](https://github.com/01010011011000010111001101001/Deluxo/releases/tag/v1.1). Close the game and runner, open Setup, select the runner's executable, then choose **Install**. **All controls** lets you remap bindings. Setup reuses a compatible VISE installation and can uninstall Deluxo without removing shared VISE. The **Updates** button opens GitHub Releases.
 
 ## Manual installation
 
-The current 1.1 manual package is being prepared for release. The existing [V59 working snapshot](https://github.com/01010011011000010111001101001/Deluxo/releases/tag/v59-working-20261222) remains available, with [manual installation instructions](MANUAL-INSTALL.md), [source](Source) and [file checksums](MANUAL-INSTALL-SHA256.csv).
+Download **[Deluxo-1.1-manual-install.zip](https://github.com/01010011011000010111001101001/Deluxo/releases/download/v1.1/Deluxo-1.1-manual-install.zip)** from [Releases](https://github.com/01010011011000010111001101001/Deluxo/releases/tag/v1.1). It contains the 348 mod files. Verify either download with [SHA256SUMS.txt](https://github.com/01010011011000010111001101001/Deluxo/releases/download/v1.1/SHA256SUMS.txt). If VISE is not installed, use a compatible VISE runtime or the Windows installer above. The [older V59 snapshot](https://github.com/01010011011000010111001101001/Deluxo/releases/tag/v59-working-20261222) is retained for reference.
 
 Use a compatible **GTA VI 1.0.2.1 Story Mode runner** with working **VISE, ViceHook, Luau and VFS stream overrides**. Tested on VODKA; not every runner or build is verified.
 
